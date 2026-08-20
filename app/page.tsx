@@ -87,7 +87,7 @@ export default function Home() {
       <Footer onOrderClick={() => triggerOrderModal("general")} />
 
       {/* Floating WhatsApp Button */}
-      <FloatingWhatsApp onOrderClick={() => triggerOrderModal("general")} />
+      <FloatingWhatsApp />
 
       {/* WhatsApp Lead Generation Order Modal */}
       <OrderModal
